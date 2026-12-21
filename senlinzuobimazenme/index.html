@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>森林作弊码怎么开启_森林作弊码开启方法_森林游戏作弊指令</title>
+<meta name="description" content="森林作弊码怎么开启？本页详解森林游戏作弊码开启方法、控制台命令与常用作弊指令，覆盖单机开启步骤、快捷键与常见问题。">
+<meta name="keywords" content="森林作弊码怎么开启,森林作弊码,森林控制台,森林作弊指令">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/forest-cheat-codes/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#12493c;
+  --brand-light:#e7f3ef;
+  --accent:#d9822b;
+  --accent-light:#fdf1e2;
+  --ink:#1c2b28;
+  --ink-soft:#4a5d58;
+  --line:#d3e2dd;
+  --bg:#f6fbf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,73,60,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--brand-dark);font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2f9a80);display:grid;place-items:center;color:#fff;font-size:1.05rem;flex:0 0 auto}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;text-decoration:none;color:var(--ink-soft);font-size:.95rem;font-weight:600;transition:.2s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.55rem .85rem;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 55%,#2b8a72 100%);
+  color:#fff;position:relative;overflow:hidden;
+  padding:3.6rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;font-weight:800}
+.hero p{color:rgba(255,255,255,.9);font-size:1.05rem;margin:0 0 1.4rem;max-width:36rem}
+.kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:99px;font-size:.85rem;letter-spacing:.4px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:10px;text-decoration:none;font-weight:700;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:0;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1600;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.btn-primary:hover{transform:translateY(-2px);background:#e8933a}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:var(--radius);padding:1.2rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+  color:var(--ink);transform:rotate(-1.2deg);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .75rem;color:var(--brand-dark)}
+.cmd-list{list-style:none;margin:0;padding:0;font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.88rem}
+.cmd-list li{display:flex;justify-content:space-between;gap:.6rem;padding:.42rem .55rem;border-radius:7px;background:var(--brand-light);margin-bottom:.4rem}
+.cmd-list li span:last-child{color:var(--brand-dark);font-weight:700}
+.hero-card .note{font-size:.8rem;color:var(--ink-soft);margin:.7rem 0 0;font-family:inherit}
+/* sections */
+section{padding:3.4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);position:relative;display:inline-block}
+.section-head h2::after{content:"";display:block;height:4px;width:56px;border-radius:4px;background:var(--accent);margin-top:.5rem}
+.section-head p{margin:.6rem 0 0;color:var(--ink-soft);max-width:52rem}
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9cfc3}
+.card h3{font-size:1.08rem;margin:.2rem 0 .6rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.step-no{
+  display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.95rem;margin-bottom:.4rem;
+}
+/* code block */
+.code{
+  background:#10302a;color:#d7f2e8;border-radius:12px;padding:1.1rem 1.2rem;font-family:ui-monospace,Consolas,Menlo,monospace;
+  font-size:.9rem;overflow-x:auto;line-height:1.9;border:1px solid #1d4d42;
+}
+.code .c{color:#8dc9b5}
+.code .k{color:#ffcf8b}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:99px;
+  font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-left:auto}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:9px;font-size:.92rem;font-family:inherit;min-width:12rem;
+  background:#fff;color:var(--ink);
+}
+.cmd-item{transition:opacity .2s,transform .2s}
+.cmd-item.hide{display:none}
+.cmd-item code{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);padding:.15rem .55rem;border-radius:6px;
+  font-family:ui-monospace,Consolas,monospace;font-size:.88rem;margin-bottom:.5rem;
+}
+.cmd-item .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;gap:.6rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:99px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  color:var(--ink-soft);font-family:inherit;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:var(--accent-light);border-color:var(--accent);color:#a35a10;font-weight:700}
+/* article-ish */
+.article-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem}
+.prose h3{color:var(--brand-dark);font-size:1.12rem;margin:1.5rem 0 .5rem}
+.prose p{margin:.6rem 0;color:var(--ink-soft)}
+.aside-box{
+  background:var(--brand-light);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);align-self:start;
+}
+.aside-box h3{margin:.1rem 0 .7rem;font-size:1.02rem;color:var(--brand-dark)}
+.aside-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.aside-box li{margin-bottom:.45rem}
+/* FAQ */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s;
+}
+details[open]{border-color:#a9cfc3;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.95rem}
+/* footer */
+.site-footer{background:#0f2a24;color:#c8ded7;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer a{color:#9fd3c4;text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid #1d443b;margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:40;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#123c33;color:#fff;padding:.7rem 1.3rem;
+  border-radius:99px;font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:34rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 0;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{padding:.75rem 5vw;border-radius:0;font-size:1rem}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .hero{padding:2.6rem 0 2.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">森</span>
+      <span>森林作弊码怎么开启</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#start">开启步骤</a></li>
+        <li><a href="#codes">作弊指令</a></li>
+        <li><a href="#guide">新手要点</a></li>
+        <li><a href="#risk">注意与风险</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">单人模式 · 控制台开启 · 指令速查</span>
+        <h1>森林作弊码怎么开启：从启动参数到指令输入的完整流程</h1>
+        <p>《森林》的作弊功能藏在启动参数与控制台里，很多人反复搜索“森林作弊码怎么开启”，卡在第一步。本篇把开启开关、快捷键呼叫、指令拼写与单人/多人模式差异讲清楚，照着设置即可在游戏内自由使用各类森林作弊指令。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#start">查看开启步骤</a>
+          <a class="btn btn-ghost" href="#codes">浏览指令清单</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="常用作弊指令速览">
+        <h2>高频指令速览</h2>
+        <ul class="cmd-list">
+          <li><span>godmode on</span><span>无敌</span></li>
+          <li><span>addallitems</span><span>全部物品</span></li>
+          <li><span>speedyrun on</span><span>加速快跑</span></li>
+          <li><span>killallcreeps</span><span>清除野人</span></li>
+          <li><span>setday 1</span><span>切换天数</span></li>
+        </ul>
+        <p class="note">指令仅在开启作弊的单人存档中生效，输入时注意大小写与空格。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>森林作弊码怎么开启：四步完成设置</h2>
+        <p>《森林》并不把作弊菜单直接摆在设置界面里，而是通过 Steam 启动参数或游戏内控制台触发。下面四步适用于单机存档，建议按顺序操作，避免中途因参数未生效而重复尝试。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="step-no">1</span>
+          <h3>添加启动参数</h3>
+          <p>在 Steam 库中右键《森林》，进入属性，找到启动选项，在输入框内填入 <strong>-cheatmode</strong>，保存后完全退出游戏再重新启动，让参数真正生效。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">2</span>
+          <h3>进入单人存档</h3>
+          <p>选择单人模式并载入存档，或新建一个单人档。多人联机房间默认不响应本地控制台指令，这是搜索森林作弊码怎么开启时最常见的误区。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">3</span>
+          <h3>唤醒控制台</h3>
+          <p>进入游戏后按 <strong>F1</strong> 调出控制台窗口，部分版本使用反引号键。若按键无反应，先确认启动参数拼写是否准确，再检查输入法是否处于中文状态。</p>
+        </article>
+        <article class="card">
+          <span class="step-no">4</span>
+          <h3>输入并确认指令</h3>
+          <p>在控制台输入指令后回车，成功时界面会给出反馈。建议先用轻量指令测试，例如查看帮助或切换光照，确认控制台已正常接管输入。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <p style="color:var(--ink-soft);margin:0 0 .7rem">以 Steam 启动项为例，参数可以带空格与其他选项共存：</p>
+        <pre class="code"><span class="c">// Steam → 属性 → 启动选项</span>
+<span class="k">-cheatmode</span>
+
+<span class="c">// 进入游戏后按 F1，输入以下示例</span>
+<span class="k">godmode on</span>
+<span class="k">addallitems</span>
+<span class="k">speedyrun on</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="codes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>森林作弊指令清单与筛选</h2>
+        <p>下面整理的是森林作弊指令中较常用的部分，按功能标签分类。可以用上方的标签按钮快速筛选，也可以在搜索框中输入关键词实时过滤，例如输入“物品”或“speed”。每条指令的状态本地记录，点击“有用”可以留下反馈。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="survive" aria-pressed="false">生存强化</button>
+        <button class="chip" data-filter="item" aria-pressed="false">物品资源</button>
+        <button class="chip" data-filter="world" aria-pressed="false">世界环境</button>
+        <button class="chip" data-filter="clear" aria-pressed="false">清场调整</button>
+        <div class="search-box">
+          <input type="search" id="cmdSearch" placeholder="搜索指令或功能…" aria-label="搜索作弊指令">
+        </div>
+      </div>
+      <div class="grid grid-3" id="cmdGrid">
+        <article class="card cmd-item" data-cat="survive" data-keywords="godmode 无敌 生存">
+          <code>godmode on / off</code>
+          <h3>无敌模式</h3>
+          <p>开启后角色不再受到野人与动物伤害，适合熟悉地形或测试指令时使用；关闭后恢复正常受击判定。</p>
+          <div class="meta"><span>生存强化</span><button class="like-btn" data-like="1">有用 48</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="survive" data-keywords="speedyrun 加速 快跑 移动">
+          <code>speedyrun on / off</code>
+          <h3>高速奔跑</h3>
+          <p>显著提升移动速度，穿越森林地图更省时间，注意在下坡与悬崖附近关闭，避免冲出地形。</p>
+          <div class="meta"><span>生存强化</span><button class="like-btn" data-like="2">有用 36</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="item" data-keywords="addallitems 物品 资源 全物品">
+          <code>addallitems</code>
+          <h3>获得全部物品</h3>
+          <p>一次性补齐可用物资，适合想直接推进建造与合成的玩家，使用前建议先手动存档以防覆盖。</p>
+          <div class="meta"><span>物品资源</span><button class="like-btn" data-like="3">有用 71</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="item" data-keywords="item 物资 添加 指定">
+          <code>additem &lt;编号&gt;</code>
+          <h3>添加指定物品</h3>
+          <p>按编号定向补充某类物资，比全物品更克制，便于对照配方逐个准备建筑与工具材料。</p>
+          <div class="meta"><span>物品资源</span><button class="like-btn" data-like="4">有用 22</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="world" data-keywords="setday 天数 时间 环境">
+          <code>setday &lt;数字&gt;</code>
+          <h3>设置游戏天数</h3>
+          <p>直接跳转到指定天数，用于观察不同阶段的野人活动强度，也方便对比昼夜节律对探索的影响。</p>
+          <div class="meta"><span>世界环境</span><button class="like-btn" data-like="5">有用 29</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="world" data-keywords="fasttime 时间 加速 昼夜">
+          <code>fasttime</code>
+          <h3>时间加速</h3>
+          <p>让昼夜循环快速推进，常用于建造环节等待夜晚来临或观察光照变化，配合无敌使用更安全。</p>
+          <div class="meta"><span>世界环境</span><button class="like-btn" data-like="6">有用 18</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="clear" data-keywords="killallcreeps 清除 野人 清场">
+          <code>killallcreeps</code>
+          <h3>清除全部敌人</h3>
+          <p>清空当前区域内的敌对生物，适合营地被围困时快速脱身，也可用于自由搭建而不受干扰。</p>
+          <div class="meta"><span>清场调整</span><button class="like-btn" data-like="7">有用 55</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="clear" data-keywords="killenemies 敌人 清除 范围">
+          <code>killenemies</code>
+          <h3>清除附近敌人</h3>
+          <p>作用范围小于全清指令，更适合精确处理身边威胁，减少对周边场景状态的整体影响。</p>
+          <div class="meta"><span>清场调整</span><button class="like-btn" data-like="8">有用 14</button></div>
+        </article>
+        <article class="card cmd-item" data-cat="survive" data-keywords="survival 生存 状态 恢复">
+          <code>survival</code>
+          <h3>恢复生存状态</h3>
+          <p>用于补齐饱食、体力等基础状态，在长距离探索后快速回到可行动状态，减少等待时间。</p>
+          <div class="meta"><span>生存强化</span><button class="like-btn" data-like="9">有用 33</button></div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:1.2rem;text-align:center">没有匹配的指令，试试更换关键词，例如“时间”或“物品”。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>开启前后的实用要点</h2>
+        <p>不少玩家在搜索森林作弊码怎么开启之后，真正困惑的是“为什么输进去没反应”。下面从启动参数、输入方式、存档安全三个角度说明容易忽略的细节。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>启动参数必须完整且无多余符号</h3>
+          <p>Steam 启动选项里填写的是连字符加英文单词的组合，前后不要加引号，也不要写成中文破折号。如果同时需要全屏或分辨率相关参数，用空格分隔即可。参数生效的直观判断是：进游戏后按功能键能弹出控制台窗口。若窗口一闪而过或完全不出现，优先回到属性面板核对拼写，并确认游戏进程已彻底重启。</p>
+          <h3>控制台输入与输入法冲突</h3>
+          <p>控制台只识别英文状态下的字符，中文输入法会导致指令被吞掉或字符异常。开启控制台前先切换英文输入，输入过程中避免使用自动补全或智能联想。指令里的空格、大小写与参数顺序都要保持规范，例如切换类指令通常带有 on 或 off，漏掉参数则可能被判定为无效。</p>
+          <h3>单人档与多人档的差异</h3>
+          <p>本地控制台的作弊能力主要面向单人模式，联机房间中客户端执行的指令往往不会改变服务器状态。如果希望在多人环境做测试，更稳妥的方式是先在单人档验证指令效果，再决定是否用于正式玩法。想长期保留正常进度时，可以在开启前复制存档，测试完毕后恢复原始文件。</p>
+          <h3>过度使用带来的体验落差</h3>
+          <p>无敌、全物品这类指令会明显削弱生存压力，长时间使用后容易失去资源管理与夜间防御的紧张感。更推荐的用法是分阶段启用：前期用指令快速搭好营地骨架，中期关闭全部作弊继续正常推进，把作弊当作调试工具而不是默认玩法。这样既能体验建造乐趣，也保留《森林》本身的节奏。</p>
+        </div>
+        <aside class="aside-box" aria-label="开启检查清单">
+          <h3>开启前检查清单</h3>
+          <ul>
+            <li>确认处于单人存档，而非联机房间</li>
+            <li>启动项中已保存作弊参数并重启游戏</li>
+            <li>输入法切换为英文，避免字符丢失</li>
+            <li>建议先备份存档，测试后再决定保留与否</li>
+            <li>只启用需要的指令，其余保持关闭</li>
+          </ul>
+          <button class="btn btn-primary" id="copyBtn" style="margin-top:1rem">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>注意事项与常见风险</h2>
+        <p>作弊指令本身是游戏内置的调试能力，但使用方式不当仍可能造成进度异常。以下三点在玩家反馈中出现频率最高，建议开启前阅读。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>成就与存档状态</h3>
+          <p>部分平台会限制在开启调试参数时解锁成就，若你在意成就进度，建议把作弊测试放在独立存档中完成，避免与主线进度混用。</p>
+        </article>
+        <article class="card">
+          <h3>指令拼写导致无效</h3>
+          <p>控制台没有模糊匹配，拼写差一个字母就毫无反应。遇到无效指令时不要连续回车，先检查空格位置与参数后缀，再重新输入。</p>
+        </article>
+        <article class="card">
+          <h3>地形与碰撞异常</h3>
+          <p>高速移动叠加地形边界可能诱发穿模或卡住，遇到异常时关闭加速指令、原地存档后重载，通常即可恢复正常位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于森林作弊码怎么开启的常见问题</h2>
+        <p>以下问答整理了玩家在开启作弊功能时最常提出的疑问，点击标题即可展开查看。</p>
+      </div>
+      <details>
+        <summary>按了功能键却没有任何窗口出现，怎么办？</summary>
+        <p>先确认启动参数已保存并且游戏完全重启过；再检查是否处于多人房间，联机状态下控制台通常不会响应。仍在单人档无反应时，试着用反引号键呼叫控制台，并确认输入法为英文。</p>
+      </details>
+      <details>
+        <summary>森林作弊码只能在单人模式使用吗？</summary>
+        <p>本地控制台的主要作用范围是单人存档，联机房间的服务器状态不受客户端指令控制。想体验作弊效果，建议在单人档中测试，再决定是否用于其他玩法。</p>
+      </details>
+      <details>
+        <summary>输入 addallitems 后背包没有变化是为什么？</summary>
+        <p>常见原因包括指令被中文输入法截断、控制台未真正获得焦点，或存档本身不支持该指令。先单独输入一条简单指令验证控制台可用，再重试物品相关指令并留意屏幕反馈。</p>
+      </details>
+      <details>
+        <summary>开启作弊会影响成就吗？</summary>
+        <p>部分平台会在检测到调试参数时限制成就解锁。如果成就对你很重要，建议把作弊测试与主线进度分开存档，测试完成后再回到正常存档继续游戏。</p>
+      </details>
+      <details>
+        <summary>是否可以随时关闭作弊效果？</summary>
+        <p>大部分切换型指令都支持 on 与 off 两种参数，例如无敌和加速都能即时关闭。建议养成用完即关的习惯，避免长时间处于异常状态影响后续判断。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>森林作弊码怎么开启</h4>
+        <p style="font-size:.92rem;color:#a9c9c0">围绕《森林》作弊码开启方法、控制台指令与使用注意整理的中文速查页面，帮助玩家快速完成开启并合理使用森林作弊指令。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#start">开启步骤</a></li>
+          <li><a href="#codes">作弊指令</a></li>
+          <li><a href="#guide">实用要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#codes">森林作弊码</a></li>
+          <li><a href="#start">森林控制台</a></li>
+          <li><a href="#guide">森林作弊指令</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 森林作弊码怎么开启 · 内容仅供单人模式调试参考</span>
+      <span>请支持正版，合理使用游戏内调试功能</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "森林作弊码怎么开启",
+  "url": "https://example.com/forest-cheat-codes/",
+  "description": "森林作弊码怎么开启的完整说明，包含启动参数设置、控制台指令与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "森林作弊码怎么开启"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "按了功能键却没有任何窗口出现，怎么办？",
+      "acceptedAnswer": {"@type": "Answer", "text": "先确认启动参数已保存并且游戏完全重启过；再检查是否处于多人房间，联机状态下控制台通常不会响应。"}
+    },
+    {
+      "@type": "Question",
+      "name": "森林作弊码只能在单人模式使用吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "本地控制台的主要作用范围是单人存档，联机房间的服务器状态不受客户端指令控制。"}
+    },
+    {
+      "@type": "Question",
+      "name": "开启作弊会影响成就吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "部分平台会在检测到调试参数时限制成就解锁，建议把作弊测试与主线进度分开存档。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选 + 搜索过滤
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.cmd-item');
+  var search = document.getElementById('cmdSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = currentCat === 'all' || item.dataset.cat === currentCat;
+      var text = (item.textContent + ' ' + item.dataset.keywords).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      if(catOk && qOk){
+        item.classList.remove('hide');
+        visible++;
+      } else {
+        item.classList.add('hide');
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞数字变化 + 本地状态
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    var id = btn.dataset.like;
+    var base = parseInt(btn.textContent.replace(/[^0-9]/g,''), 10) || 0;
+    try{
+      if(localStorage.getItem('forestLike_' + id) === '1'){
+        btn.classList.add('active');
+        btn.textContent = '已赞 ' + (base + 1);
+      }
+    }catch(e){}
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = (active ? '已赞 ' : '有用 ') + (active ? base + 1 : base);
+      try{ localStorage.setItem('forestLike_' + id, active ? '1' : '0'); }catch(e){}
+    });
+  });
+
+  // 复制链接 Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
